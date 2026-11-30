@@ -54,7 +54,8 @@
   .panel.collapsed .deck,
   .panel.collapsed .legend-title,
   .panel.collapsed .legend-grid,
-  .panel.collapsed .panel-source{display:none}
+  .panel.collapsed .panel-source,
+  .panel.collapsed .panel-byline{display:none}
   .panel.collapsed{
     width:auto;max-width:calc(100% - 28px);padding:11px 34px 11px 12px;
   }
@@ -79,6 +80,9 @@
   .panel-source{
     margin-top:10px;padding-top:8px;border-top:1px solid var(--rule);
     font-size:8px;line-height:1.4;color:var(--muted);
+  }
+  .panel-byline{
+    margin-top:2px;font-size:8px;line-height:1.4;color:var(--muted);
   }
 
 
@@ -112,59 +116,6 @@
   }
   .leaflet-popup-pane{z-index:900}
 
-
-  /* ------------------------------------------------------------ map credits */
-  .attrib{
-    position:absolute;left:50%;bottom:0;transform:translateX(-50%);z-index:600;
-    font-size:8px;color:#5f665f;background:linear-gradient(to top,rgba(244,238,226,.92),rgba(244,238,226,.55),transparent);
-    padding:2px 8px 4px;white-space:nowrap;pointer-events:none;
-  }
-  .attrib a{pointer-events:auto;color:inherit;text-decoration:none;border-bottom:1px solid rgba(95,102,95,.35)}
-  .leaflet-control-scale-line{
-    background:rgba(251,246,236,.82)!important;border-color:rgba(32,39,38,.45)!important;
-    color:#45505a!important;font-size:8px!important;line-height:1.2!important;
-    padding:1px 4px!important;box-shadow:none!important;
-  }
-  .leaflet-bottom.leaflet-left{margin-bottom:5px}
-  .leaflet-control-zoom{border:0!important;box-shadow:0 2px 10px rgba(20,25,24,.12)!important;margin-top:70px!important;margin-right:14px!important}
-  .leaflet-control-zoom a{
-    background:rgba(251,246,236,.96)!important;color:var(--ink)!important;
-    border:1px solid rgba(32,39,38,.18)!important;border-bottom:0!important;
-    width:28px!important;height:28px!important;line-height:26px!important;
-    font-size:17px!important;font-weight:400!important;border-radius:0!important;
-  }
-  .leaflet-control-zoom a:last-child{border-bottom:1px solid rgba(32,39,38,.18)!important}
-  .leaflet-control-zoom a:hover{background:#fff!important}
-  .leaflet-control-attribution{display:none!important}
-
-  /* --------------------------------------------------------------- markers */
-  .pin-wrap{background:none;border:0}
-  .pin{
-    width:var(--s);height:var(--s);border-radius:50%;display:flex;align-items:center;justify-content:center;
-    background:var(--navy);border:2px solid #fff;box-shadow:0 1px 5px rgba(20,25,24,.42);
-    transition:transform .16s ease;position:relative;
-  }
-  .pin svg{width:58%;height:58%;display:block}
-  .pin.water{background:var(--teal)}
-  .pin.mine{background:var(--olive);border-radius:2px;transform:rotate(45deg)}
-  .pin.mine svg{transform:rotate(-45deg)}
-  .pin.justice{background:var(--orange)}
-  .pin.town{background:var(--navy)}
-  .pin-wrap:hover .pin{transform:scale(1.22)}
-  .pin-wrap:hover .pin.mine{transform:scale(1.18) rotate(45deg)}
-  .leaflet-tooltip.place-tip{
-    background:none;border:0;box-shadow:none;padding:0;white-space:nowrap;
-    color:var(--ink);font-family:var(--sans);text-shadow:0 0 3px var(--paper),0 0 7px var(--paper);
-  }
-  .leaflet-tooltip.place-tip:before{display:none}
-  .pt-name{display:block;font-size:9px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;line-height:1.15}
-
-  .place-tip.major .pt-name{font-size:10.5px}
-  .place-tip.water .pt-name{color:var(--teal-deep);letter-spacing:.08em}
-  .place-tip.mine .pt-name{color:#6d7116;letter-spacing:.08em}
-  .place-tip.feature .pt-name{font-family:var(--serif);font-weight:400;font-style:italic;text-transform:none;font-size:10.5px;letter-spacing:.02em;color:#5c5941}
-  .leaflet-tooltip.zoom-label{opacity:0!important;transition:opacity .2s}
-  body.zoom-labels .leaflet-tooltip.zoom-label{opacity:1!important}
 
   /* ------------------------------------------------------------ map credits */
   .attrib{
@@ -366,6 +317,7 @@
     .legend-title{font-size:8.5px}
     .legend-row{font-size:10.5px}
     .panel-source{font-size:8.5px}
+    .panel-byline{font-size:8.5px}
     .panel-toggle{
       width:26px;height:26px;top:5px;right:5px;padding:0;font-size:15px;
       display:flex;align-items:center;justify-content:center;
@@ -390,6 +342,7 @@
     .legend-row{font-size:10px}
     .deck{font-size:11px;line-height:1.42}
     .panel-source{font-size:8px}
+    .panel-byline{font-size:8px}
     .panel.collapsed{width:auto;padding:11px 38px 11px 12px;min-height:38px}
     .panel.collapsed .eyebrow{font-size:8px;white-space:normal;line-height:1.25}
     .brands{
@@ -462,6 +415,7 @@
     </div>
   </div>
   <div class="panel-source" data-i18n="source">Basemap and country shapes: © CARTO · © OpenStreetMap contributors · Hillshade: Esri, USGS, NGA, NASA and contributors · Locator: Natural Earth</div>
+  <div class="panel-byline" data-i18n="byline">Map: Federico Caruso / OBCT</div>
 </aside>
 
 <div class="brands">
@@ -671,6 +625,7 @@ const I18N = {
     kTown:'Town', kWater:'Water', kMine:'Mine',
     kRoad:'Roads', kRiver:'Rivers', kBorder:'Borders',
     source:'Basemap and country shapes: © CARTO · © OpenStreetMap contributors · Hillshade: Esri, USGS, NGA, NASA and contributors · Locator: Natural Earth',
+    byline:'Map: Federico Caruso / OBCT',
     attrib:'© <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a> · © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors',
     loading:'Loading map',
     mapLabel:'Interactive map of Breznik and Bulgaria’s water crisis',
@@ -695,6 +650,7 @@ const I18N = {
     kTown:'Città', kWater:'Bacini idrici', kMine:'Siti minerari',
     kRoad:'Strade', kRiver:'Fiumi', kBorder:'Confini',
     source:'Mappa di base e confini: © CARTO · © OpenStreetMap contributors · Hillshade: Esri, USGS, NGA, NASA e contributori · Inset map: Natural Earth',
+    byline:'Mappa: Federico Caruso / OBCT',
     attrib:'© <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a> · © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors',
     loading:'Caricamento della mappa',
     mapLabel:'Mappa interattiva di Breznik e della crisi idrica in Bulgaria',
