@@ -14,6 +14,13 @@ inglese nell'articolo EN, italiano in quello IT di balcanicaucaso.org.
   riga `source` in `I18N.it`. Modifiche solo testuali in `index.html`, nessun
   tocco a `map.js`/`tour.js` → cache-bust invariato
   (`map.js?v=20261119-35`, `tour.js?v=20261119-10`).
+- **Credit autore** (2026-11-30): riga `byline` in fondo alla legenda, dopo
+  `panel-source` (fonti): `Map: Federico Caruso / OBCT` / `Mappa: Federico
+  Caruso / OBCT`. Testo semplice, non link, stessa tipografia delle fonti
+  (8 px, colore `--muted`, nessuna riga né grassetto). Aggiunte `.panel-byline`
+  (con il corrispettivo mobile) e `.panel.collapsed .panel-byline`. Rimosso il
+  blocco CSS `map credits` duplicato in `index.html`. Solo `index.html`:
+  cache-bust invariato. Non committato.
 - Embed pronto per le due bozze Fusion/Avada: istruzioni nel README, sezione
   **Embed** (incluso il formato `[fusion_code]` in base64).
 - `screenshot-nomi-fiumi-illeggibili/` è materiale utente non tracciato: va
