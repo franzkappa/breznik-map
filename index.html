@@ -470,126 +470,138 @@ const GLYPHS = {
 const PLACES = [
   {
     id:'breznik', cat:'town', coords:[42.7417,22.8981], size:16, dir:'left', off:[-12,-4], labelClass:'major',
-    label:{ en:{name:'Breznik',sub:'5,426 residents'}, it:{name:'Breznik',sub:'5.426 abitanti'} },
-    kicker:{en:'The town at the centre',it:'La città al centro'}, title:{en:'Breznik',it:'Breznik'},
-    stat:{en:'5,426 residents',it:'5.426 abitanti'},
+    label:{ en:{name:'Breznik',sub:'5,426 residents'}, it:{name:'Breznik',sub:'5.426 abitanti'}, fr:{name:'Breznik',sub:'5 426 habitants'} },
+    kicker:{en:'The town at the centre',it:'La città al centro',fr:'La ville au centre'}, title:{en:'Breznik',it:'Breznik',fr:'Breznik'},
+    stat:{en:'5,426 residents',it:'5.426 abitanti',fr:'5 426 habitants'},
     body:{
       en:'A small town 50 km west of Sofia, among wooded hills below Bardo Hill. On 18 November 2024 the Krassava reservoir fell too low and residents faced water rationing, until April 2026. In summer 2025, manganese, arsenic and microbiological contamination made tap water unfit for human consumption.',
-      it:'Breznik è una cittadina a 50 km a ovest di Sofia, tra le colline boscose sotto il monte Bardo. Il 18 novembre 2024 il bacino di Krassava si è abbassato troppo e gli abitanti hanno affrontato il razionamento idrico, durato fino all’aprile 2026. Nell’estate 2025 manganese, arsenico e contaminazione microbiologica hanno reso l’acqua del rubinetto non potabile.'
+      it:'Breznik è una cittadina a 50 km a ovest di Sofia, tra le colline boscose sotto il monte Bardo. Il 18 novembre 2024 il bacino di Krassava si è abbassato troppo e gli abitanti hanno affrontato il razionamento idrico, durato fino all’aprile 2026. Nell’estate 2025 manganese, arsenico e contaminazione microbiologica hanno reso l’acqua del rubinetto non potabile.',
+      fr:'Une petite ville à 50 km à l’ouest de Sofia, au milieu de collines boisées sous la colline de Bardo. Le 18 novembre 2024, le réservoir de Krassava est descendu trop bas et les habitants ont subi un rationnement de l’eau, jusqu’en avril 2026. À l’été 2025, le manganèse, l’arsenic et une contamination microbiologique ont rendu l’eau du robinet impropre à la consommation humaine.'
     }
   },
   {
     id:'krassava', cat:'water', coords:[42.7870,22.8610], size:16, dir:'top', off:[0,-10], zoomLabel:true,
-    label:{ en:{name:'Krassava reservoir',sub:'Breznik’s main supply'}, it:{name:'Bacino idrico di Krassava',sub:'La fonte principale di Breznik'} },
-    kicker:{en:'Breznik’s water source',it:'La fonte idrica di Breznik'}, title:{en:'Krassava reservoir',it:'Bacino idrico di Krassava'},
-    stat:{en:'Critical low',it:'Livello critico'},
+    label:{ en:{name:'Krassava reservoir',sub:'Breznik’s main supply'}, it:{name:'Bacino idrico di Krassava',sub:'La fonte principale di Breznik'}, fr:{name:'Réservoir de Krassava',sub:'La ressource principale de Breznik'} },
+    kicker:{en:'Breznik’s water source',it:'La fonte idrica di Breznik',fr:'La ressource en eau de Breznik'}, title:{en:'Krassava reservoir',it:'Bacino idrico di Krassava',fr:'Réservoir de Krassava'},
+    stat:{en:'Critical low',it:'Livello critico',fr:'Niveau critique'},
     body:{
       en:'The reservoir that supplies Breznik. As its level dropped, restrictions tightened. In summer 2025 the available water showed excessive concentrations of manganese and arsenic, along with microbiological contamination. For months the town depended on bottled water.',
-      it:'Il bacino idrico che rifornisce Breznik. Con l’abbassarsi del livello, le restrizioni si inaspriscono. Nell’estate del 2025 l’acqua disponibile presenta concentrazioni eccessive di manganese e arsenico, oltre a contaminazione microbiologica. Per mesi la città dipende dall’acqua in bottiglia.'
+      it:'Il bacino idrico che rifornisce Breznik. Con l’abbassarsi del livello, le restrizioni si inaspriscono. Nell’estate del 2025 l’acqua disponibile presenta concentrazioni eccessive di manganese e arsenico, oltre a contaminazione microbiologica. Per mesi la città dipende dall’acqua in bottiglia.',
+      fr:'Le réservoir qui alimente Breznik. À mesure que son niveau baisse, les restrictions se durcissent. À l’été 2025, l’eau disponible présente des concentrations excessives de manganèse et d’arsenic, ainsi qu’une contamination microbiologique. Pendant des mois, la ville a dépendu de l’eau en bouteille.'
     }
   },
   {
     id:'bardo', cat:'town', coords:[42.7292,22.9136], size:16, dir:'left', off:[-13,5], labelClass:'feature', detail:true,
-    label:{ en:{name:'Bardo Hill · 929 m',sub:''}, it:{name:'Collina del Bardo · 929 m',sub:''} },
-    kicker:{en:'The hill overlooking the town',it:'La collina che domina la città'}, title:{en:'Bardo Hill',it:'Collina del Bardo'},
-    stat:{en:'929 m',it:'929 m'},
+    label:{ en:{name:'Bardo Hill · 929 m',sub:''}, it:{name:'Collina del Bardo · 929 m',sub:''}, fr:{name:'Colline de Bardo · 929 m',sub:''} },
+    kicker:{en:'The hill overlooking the town',it:'La collina che domina la città',fr:'La colline qui domine la ville'}, title:{en:'Bardo Hill',it:'Collina del Bardo',fr:'Colline de Bardo'},
+    stat:{en:'929 m',it:'929 m',fr:'929 m'},
     body:{
       en:'A wooded ridge south of Breznik; its highest point, St Nikola, reaches 929 m. On its southern flank lies the Milin Kamak gold-silver deposit.',
-      it:'Una cresta boscosa a sud di Breznik; il suo punto più alto, San Nikola, raggiunge i 929 metri. Sul suo versante meridionale si trova il giacimento di oro e argento di Milin Kamak.'
+      it:'Una cresta boscosa a sud di Breznik; il suo punto più alto, San Nikola, raggiunge i 929 metri. Sul suo versante meridionale si trova il giacimento di oro e argento di Milin Kamak.',
+      fr:'Une crête boisée au sud de Breznik ; son point culminant, Saint-Nicolas, atteint 929 mètres. Sur son versant sud se trouve le gisement d’or et d’argent de Milin Kamak.'
     }
   },
   {
     id:'milin', cat:'mine', coords:[42.7247,22.9267], size:16, dir:'right', off:[14,4], detail:true,
-    label:{ en:{name:'Milin Kamak',sub:'Gold-silver deposit · 47.75 ha'}, it:{name:'Milin Kamak',sub:'Giacimento · 47,75 ha'} },
-    kicker:{en:'The mine on the other side',it:'La miniera dall’altro lato'}, title:{en:'Milin Kamak',it:'Milin Kamak'},
-    stat:{en:'47.75 ha planned',it:'47,75 ha previsti'},
+    label:{ en:{name:'Milin Kamak',sub:'Gold-silver deposit · 47.75 ha'}, it:{name:'Milin Kamak',sub:'Giacimento · 47,75 ha'}, fr:{name:'Milin Kamak',sub:'Gisement · 47,75 ha'} },
+    kicker:{en:'The mine on the other side',it:'La miniera dall’altro lato',fr:'La mine de l’autre côté'}, title:{en:'Milin Kamak',it:'Milin Kamak',fr:'Milin Kamak'},
+    stat:{en:'47.75 ha planned',it:'47,75 ha previsti',fr:'47,75 ha prévus'},
     body:{
       en:'A gold-silver deposit held by Breznik Minerals, a subsidiary of the Asarel-Medet group. The concession covers nearly 220 hectares; the mine and processing plant are planned over 47.75 hectares. Mining had not officially begun as of autumn 2026. In summer 2026 the company proposed halving the tailings pond.',
-      it:'Un giacimento di Breznik Minerals, controllata del gruppo Asarel-Medet. La concessione copre quasi 220 ettari; è previsto che la miniera e l’impianto di lavorazione si sviluppino su 47,75 ettari di terreno. Nell’autunno 2026 l’attività non è ancora iniziata. Nell’estate 2026 l’azienda ha proposto di dimezzare il bacino di decantazione.'
+      it:'Un giacimento di Breznik Minerals, controllata del gruppo Asarel-Medet. La concessione copre quasi 220 ettari; è previsto che la miniera e l’impianto di lavorazione si sviluppino su 47,75 ettari di terreno. Nell’autunno 2026 l’attività non è ancora iniziata. Nell’estate 2026 l’azienda ha proposto di dimezzare il bacino di decantazione.',
+      fr:'Un gisement d’or et d’argent détenu par Breznik Minerals, filiale du groupe Asarel-Medet. La concession couvre près de 220 hectares ; la mine et l’usine de traitement sont prévues sur 47,75 hectares. À l’automne 2026, l’exploitation n’avait pas encore officiellement commencé. À l’été 2026, l’entreprise a proposé de réduire de moitié le bassin de décantation.'
     }
   },
   {
     id:'konska', cat:'water', coords:[42.6653,22.9180], size:15, dir:'right', off:[10,2], zoomLabel:true,
-    label:{ en:{name:'Konska River',sub:'Dry every summer'}, it:{name:'Fiume Konska',sub:'Si prosciuga ogni estate'} },
-    kicker:{en:'The river that disappears',it:'Il fiume che scompare'}, title:{en:'Konska River',it:'Fiume Konska'},
-    stat:{en:'Dry every summer',it:'Si prosciuga ogni estate'},
+    label:{ en:{name:'Konska River',sub:'Dry every summer'}, it:{name:'Fiume Konska',sub:'Si prosciuga ogni estate'}, fr:{name:'Rivière Konska',sub:'À sec chaque été'} },
+    kicker:{en:'The river that disappears',it:'Il fiume che scompare',fr:'La rivière qui disparaît'}, title:{en:'Konska River',it:'Fiume Konska',fr:'Rivière Konska'},
+    stat:{en:'Dry every summer',it:'Si prosciuga ogni estate',fr:'À sec chaque été'},
     body:{
       en:'The only substantial river in this water-poor region, residents say. It dries up each summer, leaving the Krassava reservoir as the main source for drinking water and everything else. The mining facilities already draw water, raising fears of contamination from wastewater.',
-      it:'L’unico fiume di una certa importanza in questa regione povera d’acqua. Si prosciuga ogni estate, lasciando il bacino idrico di Krassava come principale fonte di acqua potabile e per ogni altro uso. Gli impianti minerari prelevano già acqua, alimentando i timori di contaminazione da acque reflue.'
+      it:'L’unico fiume di una certa importanza in questa regione povera d’acqua. Si prosciuga ogni estate, lasciando il bacino idrico di Krassava come principale fonte di acqua potabile e per ogni altro uso. Gli impianti minerari prelevano già acqua, alimentando i timori di contaminazione da acque reflue.',
+      fr:'Selon les habitants, la seule rivière d’une certaine importance de cette région pauvre en eau. Elle s’assèche chaque été, faisant du réservoir de Krassava la principale source d’eau potable et de tout le reste. Les installations minières prélèvent déjà de l’eau, ce qui alimente les craintes de contamination par les eaux usées.'
     }
   },
   {
     id:'spring', cat:'water', coords:[42.7313343,22.9028954], size:14, dir:'left', off:[10,-10], detail:true,
-    label:{ en:{name:'Bardo spring',sub:''}, it:{name:'Sorgente del Bardo',sub:''} },
-    kicker:{en:'Arsenic in the spring',it:'Arsenico nella sorgente'}, title:{en:'Bardo mineral spring',it:'Sorgente minerale del Bardo'},
-    stat:{en:'Arsenic detected',it:'Arsenico rilevato'},
+    label:{ en:{name:'Bardo spring',sub:''}, it:{name:'Sorgente del Bardo',sub:''}, fr:{name:'Source de Bardo',sub:''} },
+    kicker:{en:'Arsenic in the spring',it:'Arsenico nella sorgente',fr:'De l’arsenic dans la source'}, title:{en:'Bardo mineral spring',it:'Sorgente minerale del Bardo',fr:'Source minérale de Bardo'},
+    stat:{en:'Arsenic detected',it:'Arsenico rilevato',fr:'Arsenic détecté'},
     body:{
       en:'The iron-rich spring in the Bardo locality. Arsenic has also been detected here, close to the planned mine site.',
-      it:'La sorgente ricca di ferro nella località del Bardo. Qui, in prossimità del sito minerario previsto, è stata rilevata anche la presenza di arsenico.'
+      it:'La sorgente ricca di ferro nella località del Bardo. Qui, in prossimità del sito minerario previsto, è stata rilevata anche la presenza di arsenico.',
+      fr:'La source riche en fer du lieu-dit de Bardo. De l’arsenic y a également été détecté, à proximité du site minier prévu.'
     }
   },
   {
     id:'sofia', cat:'justice', coords:[42.6977,23.3219], size:19, dir:'right', off:[12,1], labelClass:'major', noPin:true,
-    label:{ en:{name:'Sofia',sub:'The capital · 30 km east'}, it:{name:'Sofia',sub:'La capitale · 30 km a est'} },
+    label:{ en:{name:'Sofia',sub:'The capital · 30 km east'}, it:{name:'Sofia',sub:'La capitale · 30 km a est'}, fr:{name:'Sofia',sub:'La capitale · à 30 km à l’est'} },
   },
   {
     id:'pernik', cat:'town', coords:[42.6050,23.0350], size:16, dir:'left', off:[-12,2],
-    label:{ en:{name:'Pernik',sub:'The 2019 crisis'}, it:{name:'Pernik',sub:'La crisi del 2019'} },
-    kicker:{en:'The 2019 crisis',it:'La crisi del 2019'}, title:{en:'Pernik',it:'Pernik'},
-    stat:{en:'~100,000 people affected',it:'Circa 100.000 persone colpite'},
+    label:{ en:{name:'Pernik',sub:'The 2019 crisis'}, it:{name:'Pernik',sub:'La crisi del 2019'}, fr:{name:'Pernik',sub:'La crise de 2019'} },
+    kicker:{en:'The 2019 crisis',it:'La crisi del 2019',fr:'La crise de 2019'}, title:{en:'Pernik',it:'Pernik',fr:'Pernik'},
+    stat:{en:'~100,000 people affected',it:'Circa 100.000 persone colpite',fr:'Environ 100 000 personnes touchées'},
     body:{
       en:'In November 2019 the Studena reservoir, the city’s main supply, fell to dangerously low levels after a prolonged drought. Rationing limited water to a few hours a day for nearly 100,000 people. Ageing pipes and losses above 70% made things worse.',
-      it:'Nel novembre 2019 il bacino idrico di Studena, principale fonte di approvvigionamento della città, ha raggiunto livelli molto bassi a seguito di una prolungata siccità. L’erogazione dell’acqua è limitata a poche ore al giorno per quasi 100mila persone. Le condutture obsolete e le perdite superiori al 70% aggravano ulteriormente la situazione.'
+      it:'Nel novembre 2019 il bacino idrico di Studena, principale fonte di approvvigionamento della città, ha raggiunto livelli molto bassi a seguito di una prolungata siccità. L’erogazione dell’acqua è limitata a poche ore al giorno per quasi 100mila persone. Le condutture obsolete e le perdite superiori al 70% aggravano ulteriormente la situazione.',
+      fr:'En novembre 2019, le réservoir de Studena, principale ressource de la ville, est descendu à des niveaux dangereusement bas après une sécheresse prolongée. La distribution d’eau a été limitée à quelques heures par jour pour près de 100 000 personnes. Des conduites vétustes et des pertes supérieures à 70 % ont aggravé la situation.'
     }
   },
   {
     id:'studena', cat:'water', coords:[42.5309,23.1497], size:15, dir:'right', off:[10,3], zoomLabel:true,
-    label:{ en:{name:'Studena reservoir',sub:'Pernik’s supply'}, it:{name:'Bacino idrico di Studena',sub:'La fonte di Pernik'} },
-    kicker:{en:'Pernik’s reservoir',it:'Il bacino idrico di Pernik'}, title:{en:'Studena reservoir',it:'Bacino idrico di Studena'},
-    stat:{en:'Drought-exposed',it:'Colpito dalla siccità'},
+    label:{ en:{name:'Studena reservoir',sub:'Pernik’s supply'}, it:{name:'Bacino idrico di Studena',sub:'La fonte di Pernik'}, fr:{name:'Réservoir de Studena',sub:'La ressource de Pernik'} },
+    kicker:{en:'Pernik’s reservoir',it:'Il bacino idrico di Pernik',fr:'Le réservoir de Pernik'}, title:{en:'Studena reservoir',it:'Bacino idrico di Studena',fr:'Réservoir de Studena'},
+    stat:{en:'Drought-exposed',it:'Colpito dalla siccità',fr:'Exposé à la sécheresse'},
     body:{
       en:'The main water supply for Pernik. After a prolonged drought its level fell to a critical minimum in 2019, exposing a system weakened by ageing infrastructure, underinvestment and management failures.',
-      it:'La principale fonte di approvvigionamento idrico di Pernik. A seguito di una prolungata siccità, nel 2019 il suo livello è sceso a un minimo critico, mettendo a nudo un sistema indebolito dall’invecchiamento delle infrastrutture, dalla mancanza di investimenti e da carenze gestionali.'
+      it:'La principale fonte di approvvigionamento idrico di Pernik. A seguito di una prolungata siccità, nel 2019 il suo livello è sceso a un minimo critico, mettendo a nudo un sistema indebolito dall’invecchiamento delle infrastrutture, dalla mancanza di investimenti e da carenze gestionali.',
+      fr:'La principale ressource en eau de Pernik. Après une sécheresse prolongée, son niveau est tombé à un minimum critique en 2019, révélant un système affaibli par le vieillissement des infrastructures, le manque d’investissements et des défaillances de gestion.'
     }
   },
   {
     id:'stomana', cat:'mine', coords:[42.5932,23.1049], size:13, dir:'bottom', off:[0,9], zoomLabel:true,
-    label:{ en:{name:'Stomana steelworks',sub:''}, it:{name:'Acciaieria Stomana',sub:''} },
-    kicker:{en:'Industry and oversight',it:'Industria e istituzioni'}, title:{en:'Stomana Industry',it:'Stomana Industry'},
-    stat:{en:'Permits despite warnings',it:'Autorizzazioni concesse nonostante gli avvertimenti'},
+    label:{ en:{name:'Stomana steelworks',sub:''}, it:{name:'Acciaieria Stomana',sub:''}, fr:{name:'Aciéries Stomana',sub:''} },
+    kicker:{en:'Industry and oversight',it:'Industria e istituzioni',fr:'Industrie et institutions'}, title:{en:'Stomana Industry',it:'Stomana Industry',fr:'Stomana Industry'},
+    stat:{en:'Permits despite warnings',it:'Autorizzazioni concesse nonostante gli avvertimenti',fr:'Autorisations accordées malgré les alertes'},
     body:{
       en:'The Pernik steelworks were at the centre of the 2019–20 water scandal. Permits for industrial water withdrawals were granted despite prior warnings, even as the city rationed drinking water. The case became a symbol of the capture of public oversight.',
-      it:'L’acciaieria di Pernik è stata al centro dello scandalo idrico del 2019–20. Le autorizzazioni per i prelievi industriali di acqua sono state concesse nonostante i precedenti avvertimenti, proprio mentre la città razionava l’acqua potabile. Il caso è diventato un simbolo della mancanza di controllo pubblico.'
+      it:'L’acciaieria di Pernik è stata al centro dello scandalo idrico del 2019–20. Le autorizzazioni per i prelievi industriali di acqua sono state concesse nonostante i precedenti avvertimenti, proprio mentre la città razionava l’acqua potabile. Il caso è diventato un simbolo della mancanza di controllo pubblico.',
+      fr:'L’aciérie de Pernik a été au cœur du scandale de l’eau de 2019-2020. Les autorisations de prélèvements industriels d’eau ont été accordées malgré des alertes antérieures, alors même que la ville rationnait l’eau potable. L’affaire est devenue un symbole de la captation du contrôle public.'
     }
   },
   {
     id:'pleven', cat:'town', coords:[43.4170,24.6160], size:16, dir:'right', off:[12,0], labelClass:'major',
-    label:{ en:{name:'Pleven',sub:'>100,000 affected'}, it:{name:'Pleven',sub:'Più di 100mila colpiti'} },
-    kicker:{en:'The northern crisis',it:'La crisi nel nord'}, title:{en:'Pleven',it:'Pleven'},
-    stat:{en:'>100,000 people affected',it:'Più di 100mila persone colpite'},
+    label:{ en:{name:'Pleven',sub:'>100,000 affected'}, it:{name:'Pleven',sub:'Più di 100mila colpiti'}, fr:{name:'Pleven',sub:'Plus de 100 000 personnes touchées'} },
+    kicker:{en:'The northern crisis',it:'La crisi nel nord',fr:'La crise du Nord'}, title:{en:'Pleven',it:'Pleven',fr:'Pleven'},
+    stat:{en:'>100,000 people affected',it:'Più di 100mila persone colpite',fr:'Plus de 100 000 personnes touchées'},
     body:{
       en:'The Pleven region suffered water restrictions in the summers of 2024 and 2025, affecting more than 100,000 people. In autumn 2025 the authorities estimated that more than 85% of water was being lost through leaks.',
-      it:'La regione di Pleven subisce restrizioni idriche nelle estati del 2024 e del 2025, con ripercussioni su oltre 100mila persone. Nell’autunno del 2025 le autorità stimano che oltre l’85% dell’acqua vada persa a causa di perdite.'
+      it:'La regione di Pleven subisce restrizioni idriche nelle estati del 2024 e del 2025, con ripercussioni su oltre 100mila persone. Nell’autunno del 2025 le autorità stimano che oltre l’85% dell’acqua vada persa a causa di perdite.',
+      fr:'La région de Pleven a subi des restrictions d’eau aux étés 2024 et 2025, touchant plus de 100 000 personnes. À l’automne 2025, les autorités estimaient que plus de 85 % de l’eau était perdue à cause des fuites.'
     }
   },
   {
     id:'gorni', cat:'water', coords:[43.3616,24.3004], size:15, dir:'left', off:[-10,1], zoomLabel:true,
-    label:{ en:{name:'Gorni Dabnik reservoir',sub:'A promised treatment plant'}, it:{name:'Bacino idrico di Gorni Dabnik',sub:'Un impianto promesso'} },
-    kicker:{en:'A promised fix',it:'La promessa'}, title:{en:'Gorni Dabnik reservoir',it:'Bacino idrico di Gorni Dabnik'},
-    stat:{en:'Treatment plant proposed',it:'Proposta di realizzazione di un impianto di depurazione'},
+    label:{ en:{name:'Gorni Dabnik reservoir',sub:'A promised treatment plant'}, it:{name:'Bacino idrico di Gorni Dabnik',sub:'Un impianto promesso'}, fr:{name:'Réservoir de Gorni Dabnik',sub:'Une station promise'} },
+    kicker:{en:'A promised fix',it:'La promessa',fr:'La promesse'}, title:{en:'Gorni Dabnik reservoir',it:'Bacino idrico di Gorni Dabnik',fr:'Réservoir de Gorni Dabnik'},
+    stat:{en:'Treatment plant proposed',it:'Proposta di realizzazione di un impianto di depurazione',fr:'Station de traitement proposée'},
     body:{
       en:'A reservoir near Pleven. In 2026 the government of Rumen Radev announced funds to renovate water intakes and pipelines, build treatment plants and drill new wells. The prime minister also raised the possibility of building a treatment plant at Gorni Dabnik.',
-      it:'Un bacino idrico nei pressi di Pleven. Nel 2026 il governo di Rumen Radev annuncia lo stanziamento di fondi per il rinnovamento delle prese d’acqua e delle condutture, la costruzione di impianti di depurazione e la realizzazione di nuovi pozzi. Il primo ministro ipotizza anche di costruire un impianto di depurazione a Gorni Dabnik.'
+      it:'Un bacino idrico nei pressi di Pleven. Nel 2026 il governo di Rumen Radev annuncia lo stanziamento di fondi per il rinnovamento delle prese d’acqua e delle condutture, la costruzione di impianti di depurazione e la realizzazione di nuovi pozzi. Il primo ministro ipotizza anche di costruire un impianto di depurazione a Gorni Dabnik.',
+      fr:'Un réservoir près de Pleven. En 2026, le gouvernement de Rumen Radev a annoncé des fonds pour rénover les prises d’eau et les conduites, construire des stations de traitement et forer de nouveaux puits. Le premier ministre a également évoqué la possibilité de construire une station de traitement à Gorni Dabnik.'
     }
   },
   {
     id:'panagyurishte', cat:'mine', coords:[42.5000,24.1833], size:16, dir:'right', off:[11,0],
-    label:{ en:{name:'Panagyurishte',sub:'Asarel-Medet’s base'}, it:{name:'Panagyurishte',sub:'La base di Asarel-Medet'} },
-    kicker:{en:'The company’s home ground',it:'La sede principale dell’azienda'}, title:{en:'Panagyurishte',it:'Panagyurishte'},
-    stat:{en:'Metals in the water',it:'Metalli nell’acqua'},
+    label:{ en:{name:'Panagyurishte',sub:'Asarel-Medet’s base'}, it:{name:'Panagyurishte',sub:'La base di Asarel-Medet'}, fr:{name:'Panagyurishte',sub:'La base d’Asarel-Medet'} },
+    kicker:{en:'The company’s home ground',it:'La sede principale dell’azienda',fr:'Le bastion de l’entreprise'}, title:{en:'Panagyurishte',it:'Panagyurishte',fr:'Panagyurishte'},
+    stat:{en:'Metals in the water',it:'Metalli nell’acqua',fr:'Des métaux dans l’eau'},
     body:{
       en:'The historic base of the Asarel-Medet group in central Bulgaria. Scientific studies and expert reports examined in court documented significant deterioration in several waterways around mining facilities, associated with metals. Nothing yet formally proves that the Breznik mine would have the same impact, but residents fear it.',
-      it:'La sede storica del gruppo Asarel-Medet nella Bulgaria centrale. Studi scientifici e perizie esaminate in tribunale documentano un netto deterioramento di diversi corsi d’acqua nei pressi degli impianti minerari, correlato alla presenza di metalli. Nulla dimostra ancora formalmente che la miniera di Breznik avrebbe lo stesso impatto, ma i residenti continuano a nutrire sospetti.'
+      it:'La sede storica del gruppo Asarel-Medet nella Bulgaria centrale. Studi scientifici e perizie esaminate in tribunale documentano un netto deterioramento di diversi corsi d’acqua nei pressi degli impianti minerari, correlato alla presenza di metalli. Nulla dimostra ancora formalmente che la miniera di Breznik avrebbe lo stesso impatto, ma i residenti continuano a nutrire sospetti.',
+      fr:'Le berceau historique du groupe Asarel-Medet, dans le centre de la Bulgarie. Des études scientifiques et des expertises examinées en justice documentent une nette dégradation de plusieurs cours d’eau proches des installations minières, liée à la présence de métaux. Rien ne prouve encore formellement que la mine de Breznik aurait le même impact, mais les habitants le craignent.'
     }
   }
 ];
@@ -599,21 +611,21 @@ const PLACES = [
 // centroids for Greece and Turkey fall outside the frame and sometimes land on
 // the wrong side of a border.
 const COUNTRY_LABELS = [
-  { en:'Bulgaria', it:'Bulgaria', coords:[42.90,25.50], major:true },
-  { en:'Romania', it:'Romania', coords:[44.35,25.20] },
-  { en:'Serbia', it:'Serbia', coords:[43.30,21.90] },
-  { en:'Kosovo', it:'Kosovo', coords:[42.60,20.90] },
-  { en:'Montenegro', it:'Montenegro', coords:[42.90,19.10] },
-  { en:'Albania', it:'Albania', coords:[41.30,20.00] },
-  { en:'North Macedonia', it:'Macedonia del Nord', coords:[41.60,21.70] },
-  { en:'Greece', it:'Grecia', coords:[41.30,24.40] },
-  { en:'Turkey', it:'Turchia', coords:[41.40,27.00] },
-  { en:'Bosnia and Herzegovina', it:'Bosnia Erzegovina', coords:[44.20,18.40] },
-  { en:'Croatia', it:'Croazia', coords:[45.40,18.60] },
-  { en:'Hungary', it:'Ungheria', coords:[46.40,20.20] },
-  { en:'Moldova', it:'Moldavia', coords:[46.20,28.60] },
-  { en:'Ukraine', it:'Ucraina', coords:[45.80,29.00] },
-  { en:'Black Sea', it:'Mar Nero', coords:[43.10,28.50], sea:true }
+  { en:'Bulgaria', it:'Bulgaria', fr:'Bulgarie', coords:[42.90,25.50], major:true },
+  { en:'Romania', it:'Romania', fr:'Roumanie', coords:[44.35,25.20] },
+  { en:'Serbia', it:'Serbia', fr:'Serbie', coords:[43.30,21.90] },
+  { en:'Kosovo', it:'Kosovo', fr:'Kosovo', coords:[42.60,20.90] },
+  { en:'Montenegro', it:'Montenegro', fr:'Monténégro', coords:[42.90,19.10] },
+  { en:'Albania', it:'Albania', fr:'Albanie', coords:[41.30,20.00] },
+  { en:'North Macedonia', it:'Macedonia del Nord', fr:'Macédoine du Nord', coords:[41.60,21.70] },
+  { en:'Greece', it:'Grecia', fr:'Grèce', coords:[41.30,24.40] },
+  { en:'Turkey', it:'Turchia', fr:'Turquie', coords:[41.40,27.00] },
+  { en:'Bosnia and Herzegovina', it:'Bosnia Erzegovina', fr:'Bosnie-Herzégovine', coords:[44.20,18.40] },
+  { en:'Croatia', it:'Croazia', fr:'Croatie', coords:[45.40,18.60] },
+  { en:'Hungary', it:'Ungheria', fr:'Hongrie', coords:[46.40,20.20] },
+  { en:'Moldova', it:'Moldavia', fr:'Moldavie', coords:[46.20,28.60] },
+  { en:'Ukraine', it:'Ucraina', fr:'Ukraine', coords:[45.80,29.00] },
+  { en:'Black Sea', it:'Mar Nero', fr:'Mer Noire', coords:[43.10,28.50], sea:true }
 ];
 
 const I18N = {
@@ -666,15 +678,41 @@ const I18N = {
     tourOverviewLabel:'Torna alla panoramica',
     tourPlace:'Luogo {i} di {n}: {name}',
     openPopup:'{name} — apri la scheda'
+  },
+  fr:{
+    eyebrow:'Bulgarie • Eau et démocratie',
+    title:'Breznik et<br><em>la crise de l’eau</em>',
+    deck:'Une carte des lieux qui montrent comment, en Bulgarie, l’accès à l’eau potable révèle les fractures de la démocratie et les inégalités sociales.',
+    legendTitle:'Légende',
+    kTown:'Villes', kWater:'Réservoirs', kMine:'Sites miniers',
+    kRoad:'Routes', kRiver:'Rivières', kBorder:'Frontières',
+    source:'Fond de carte et frontières : © CARTO · © OpenStreetMap contributors · Hillshade : Esri, USGS, NGA, NASA et contributeurs · Inset map : Natural Earth',
+    byline:'Carte : Federico Caruso / OBCT',
+    attrib:'© <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a> · © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors',
+    loading:'Chargement de la carte',
+    mapLabel:'Carte interactive de Breznik et de la crise de l’eau en Bulgarie',
+    legendLabel:'Légende de la carte',
+    toggleLegend:'Afficher ou masquer la légende',
+    locatorLabel:'Carte de localisation',
+    locatorAlt:'Carte de localisation de la Bulgarie dans les Balkans',
+    tourLabel:'Visite',
+    tourGroupLabel:'Visite guidée de la carte',
+    tourPrev:'Lieu précédent',
+    tourNext:'Lieu suivant',
+    tourOverview:'Vue d’ensemble',
+    tourOverviewLabel:'Revenir à la vue d’ensemble',
+    tourPlace:'Lieu {i} sur {n} : {name}',
+    openPopup:'{name} — ouvrir la fiche'
   }
 };
 
 // The language comes from the host page's iframe: the Italian article embeds
-// it/?lang=it, the English one it/ (see README, "Embed"). Anything else falls
-// back to English, so an old link without the parameter keeps working.
+// it/?lang=it, the French one ?lang=fr, the English one it/ (see README,
+// "Embed"). Anything else falls back to English, so an old link without the
+// parameter keeps working.
 function langFromQuery() {
   const lang = new URLSearchParams(window.location.search).get('lang');
-  return lang === 'it' ? 'it' : 'en';
+  return lang === 'it' || lang === 'fr' ? lang : 'en';
 }
 
 const state = { lang:langFromQuery(), baseZoom:0, open:null };

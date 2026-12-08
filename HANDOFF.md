@@ -3,10 +3,25 @@
 ## Obiettivo
 
 Mappa interattiva della crisi idrica di Breznik per l'articolo CIJI/OBCT
-"Democracy Running Dry", da embeddare tramite iframe. Serve in due lingue:
-inglese nell'articolo EN, italiano in quello IT di balcanicaucaso.org.
+"Democracy Running Dry", da embeddare tramite iframe. Serve in tre lingue:
+inglese nell'articolo EN, italiano in quello IT di balcanicaucaso.org,
+francese in quello FR.
 
-## Stato attuale (2026-11-19)
+## Stato attuale (2026-12-08)
+
+- **Lingua francese** (`?lang=fr`, redirect `/fr/`): aggiunto il blocco `fr` a
+  `PLACES` (label/kicker/title/stat/body per 12 POI), `COUNTRY_LABELS` e
+  `I18N`; `langFromQuery()` accetta `it` e `fr`. Nessuna modifica a
+  `map.js`/`tour.js` → cache-bust invariato. Creato `fr/index.html`,
+  `check.sh` aggiornato (`fr/index.html`, `lang=fr`, `fr:{`). README: terzo
+  snippet embed + nota su `[fusion_code]`; typographie française
+  (spazi prima di `:`/`;`, `5 426 habitants`, `47,75 ha`).
+- **Verificato** (Playwright, locale): `?lang=fr` → titolo, h1, legenda
+  ("Villes / Réservoirs / Sites miniers / Routes / Rivières / Frontières"),
+  fonte, crediti, tour ("VISITE", "1 / 11", "Lieu 1 sur 11 : Breznik", pin
+  "Breznik — ouvrir la fiche"), popup Breznik, etichette paese "Bulgarie" e
+  "Mer Noire". 0 errori JS. `?lang=en` e `?lang=it` invariati.
+  `./scripts/check.sh`: `ALL CHECKS PASS`.
 
 - **Pubblicato**: `c3c27ed` su `origin/main` (task bilingue `b5e0628` +
   HANDOFF). Deploy GitHub Pages verificato in produzione.

@@ -17,9 +17,9 @@ The page fills the iframe viewport; the host page only needs to set a height. A 
 
 ## Embed
 
-The map is published from this repository with GitHub Pages. It is served in **English at `/`** and in **Italian at `/?lang=it`** (a request for `/it/` redirects there). Both languages are the same `index.html`: the Italian texts for the places, the interface and the country labels already live in `PLACES` and `I18N`, and `?lang=` simply selects them. Any other value, or no value at all, falls back to English, so old links keep working.
+The map is published from this repository with GitHub Pages. It is served in **English at `/`**, in **Italian at `/?lang=it`** (a request for `/it/` redirects there) and in **French at `/?lang=fr`** (`/fr/` redirects there). All three languages are the same `index.html`: the translated texts for the places, the interface and the country labels already live in `PLACES`, `I18N` and `COUNTRY_LABELS`, and `?lang=` simply selects them. Any other value, or no value at all, falls back to English, so old links keep working.
 
-The two articles therefore need **one snippet each**, with the same markup apart from the `src`:
+Each article therefore needs **one snippet**, with the same markup apart from the `src`:
 
 ```html
 <!-- English article -->
@@ -43,12 +43,23 @@ The two articles therefore need **one snippet each**, with the same markup apart
 </iframe>
 ```
 
+```html
+<!-- French article -->
+<iframe
+  src="https://franzkappa.github.io/breznik-map/?lang=fr"
+  title="Breznik et la crise de l’eau — carte interactive"
+  style="width:100%; height:800px; border:0; display:block"
+  loading="lazy"
+  allow="fullscreen">
+</iframe>
+```
+
 Notes:
 
 - Both pages carry `noindex`, so the map is not indexed on its own; the search engines index the articles.
 - Use `style="height:…"` rather than the `height="800px"` attribute: the CSS value is valid HTML and wins over builder styles.
 - If the iframe is pasted through a shortcode (`[fusion_code]`) that strips `loading`, nothing breaks; it only means the map starts loading immediately.
-- To preview another language from the console: `?lang=en` (or no parameter).
+- To preview another language from the console: `?lang=en` (or no parameter), `?lang=it`, `?lang=fr`.
 
 ### Pasted through Avada / Fusion Builder
 
@@ -64,10 +75,11 @@ Both forms work: paste the plain `<iframe …>` in the block's HTML field and Fu
 python3 -c 'import base64,sys;print(base64.b64encode(sys.stdin.read().encode()).decode())'
 ```
 
-The payloads used for the two articles, with the original embed's attributes (`style="border:1px #FFFFFF none"`, `width="100%"`, `height="800px"`, `scrolling="no"`, `frameborder="no"`), are:
+The payloads used for the articles, with the original embed's attributes (`style="border:1px #FFFFFF none"`, `width="100%"`, `height="800px"`, `scrolling="no"`, `frameborder="no"`), are:
 
 - **English**: `<iframe style="border:1px #FFFFFF none" src="https://franzkappa.github.io/breznik-map/" title="Breznik and the water crisis — interactive map" width="100%" height="800px" scrolling="no" frameborder="no" allow="fullscreen"></iframe>`
 - **Italian**: the same markup with `src="https://franzkappa.github.io/breznik-map/?lang=it"` and `title="Breznik e la crisi idrica — mappa interattiva"`.
+- **French**: the same markup with `src="https://franzkappa.github.io/breznik-map/?lang=fr"` and `title="Breznik et la crise de l’eau — carte interactive"`.
 
 ## Basemap
 
@@ -94,7 +106,8 @@ The visual treatment in `map.js` follows the Le Monde reference: paper backgroun
 - **Legend inside the map**, in a semi-transparent panel at top left, with a short explanation and a key for the point and line symbols used on the map. Points sit in the left column and lines in the right one.
 - **Guided tour bar** at the bottom centre: previous/next buttons move through the eleven story stops and open the matching popup; a dedicated **Overview** button returns to the general view.
 - **Popups** with the article’s key facts. The Breznik popup also summarises the very local places — Bardo Hill, Milin Kamak, the Konska and the Bardo spring — which at the national scale would otherwise sit on top of each other. If a popup would overlap the legend, the legend minimises automatically so the popup stays readable. On phones, a direct tap on a pin nudges the map so the whole popup stays on screen and above the tour bar.
-- **English and Italian**: the same page, chosen with `?lang=` (see “Embed”). The place names, popup texts, interface and country labels are already translated in `PLACES`, `I18N` and `COUNTRY_LABELS`; river, lake, region and city labels stay in their Latin transliteration in both languages.
+- **English, Italian and French**: the same page, chosen with `?lang=` (see “Embed”). The place names, popup texts, interface and country labels are already translated in `PLACES`, `I18N` and `COUNTRY_LABELS`; river, lake, region and city labels stay in their Latin transliteration in every language.
+- The **French copy** (December 2026) follows the same editorial choices as the Italian: “réservoir de …” for every reservoir, “Réservoirs” and “Sites miniers” as legend keys, French typography (spaces before `:` and `;`, non-breaking thousands: `5 426 habitants`, `47,75 ha`), and “Inset map” kept as an untranslated source credit.
 - The **Italian copy was revised editorially** in November 2026: all thirteen popups, the deck, the legend keys and the source line. The Italian uses “bacino idrico di …” for every reservoir (Krassava, Studena, Gorni Dabnik), “Bacini idrici” and “Siti minerari” as legend keys, “Collina del Bardo” (the Breznik popup still says “monte Bardo”), the present tense for ongoing conditions, and “Inset map” as an untranslated source credit. The residents figure stays `5.426 abitanti`.
 - **Author credit**: `Map: Federico Caruso / OBCT` (`Mappa: …` in Italian) closes the legend, right after the basemap source line, in the same small muted type (no rule or bold). Hidden with the sources when the legend is collapsed. The changes also removed the duplicate `map credits` CSS block that had crept into `index.html`.
 - In short iframes (height below 680 px) or narrow ones (width below 760 px) the legend starts collapsed to a single bar with the line “Bulgaria • Water and democracy” (or “Bulgaria • Acqua e democrazia”); the **+** button expands it.
@@ -115,8 +128,9 @@ The guided tour is integrated into `index.html`; `tour.html` is only a redirect 
 ## Files
 
 ```
-index.html                 the iframe-ready map, with the integrated guided tour (?lang=en|it)
+index.html                 the iframe-ready map, with the integrated guided tour (?lang=en|it|fr)
 it/index.html              redirect to ../?lang=it, for the Italian embed
+fr/index.html              redirect to ../?lang=fr, for the French embed
 tour.html                  redirect to index.html for old links
 map.js                     MapLibre setup, CARTO styling, markers, popups, locator
 tour.js                    guided-tour sequence, buttons and keyboard controls
@@ -150,6 +164,7 @@ The map uses the coordinates verified in `verification/`: 12 pins plus Sofia as 
 python3 -m http.server 8000
 # English: http://localhost:8000
 # Italian: http://localhost:8000/?lang=it (or http://localhost:8000/it/)
+# French:  http://localhost:8000/?lang=fr (or http://localhost:8000/fr/)
 ```
 
 Quick check before a commit:
@@ -158,7 +173,7 @@ Quick check before a commit:
 ./scripts/check.sh
 ```
 
-The script cannot run the JavaScript: after a change, reload the page and check the console in **both** languages.
+The script cannot run the JavaScript: after a change, reload the page and check the console in **every** language.
 
 You can also open `index.html` directly from disk; the local highlight, borders and labels are scripts, not fetched GeoJSON files. Network access is required for the CARTO style/tiles and the ArcGIS hillshade. The CARTO, OpenStreetMap and Esri/USGS/NASA attributions must remain visible; see `verification/README.md` for the POI audit.
 

@@ -31,6 +31,7 @@ echo "== Asset richiesti =="
 for f in \
   index.html \
   it/index.html \
+  fr/index.html \
   map.js \
   tour.js \
   assets/borders.js \
@@ -49,6 +50,8 @@ grep -q "const STOPS" tour.js
 grep -q "map.js" index.html
 grep -q "tour.js" index.html
 grep -q 'lang=it' it/index.html
+grep -q 'lang=fr' fr/index.html
 grep -q "it:{" index.html
+grep -q "fr:{" index.html
 
 echo "OK: controlli superati"
